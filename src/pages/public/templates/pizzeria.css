@@ -1,0 +1,6 @@
+.menu-layout-pizzeria header > div:first-child { height: 13rem; }
+.menu-layout-pizzeria.menu-cards-grid section[aria-labelledby='menu-title'] > div:last-child ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.menu-layout-pizzeria section[aria-labelledby='menu-title'] > div:last-child li > .t-card { min-height: 8rem; border-width: 2px; }
+@media (max-width: 420px) {
+  .menu-layout-pizzeria.menu-cards-grid section[aria-labelledby='menu-title'] > div:last-child ul { grid-template-columns: 1fr; }
+}

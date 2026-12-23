@@ -1,0 +1,5 @@
+.menu-layout-premium h1, .menu-layout-premium h2, .menu-layout-premium h3 { font-family: ui-serif, Georgia, Cambria, 'Times New Roman', serif; }
+.menu-layout-premium header > div:first-child { height: 15rem; }
+.menu-layout-premium header > div:nth-child(2) { text-align: center; }
+.menu-layout-premium header > div:nth-child(2) > div:first-child { margin-inline: auto; }
+.menu-layout-premium main { margin-top: 2.5rem; }

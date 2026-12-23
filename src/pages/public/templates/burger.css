@@ -1,0 +1,5 @@
+.menu-layout-burger { --r: 12px; }
+.menu-layout-burger header > div:first-child { height: 12rem; }
+.menu-layout-burger section[aria-labelledby='menu-title'] > div:last-child li > .t-card { box-shadow: 0 5px 18px color-mix(in srgb, var(--c-text) 8%, transparent); }
+.menu-layout-burger.menu-cards-compact section[aria-labelledby='menu-title'] > div:last-child li > .t-card > button:nth-of-type(2) { display: none; }
+.menu-layout-burger.menu-cards-photo section[aria-labelledby='menu-title'] > div:last-child li > .t-card { background: color-mix(in srgb, var(--c-primary) 5%, var(--c-bg)); }
